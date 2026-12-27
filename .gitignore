@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+
+# Data files, in case the data directory is inside this folder
+config.json
+last-good.json
+state.json
+state.bad
+switch.json
+switch.bad
+queue/
+reader.log
+reader.log.1
+*.lock
+vit.py
+vit-*.tmp*
+play-*
+
+# Folders made by the tests
+tmp*/

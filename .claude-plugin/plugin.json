@@ -1,0 +1,9 @@
+{
+  "name": "voices-in-turn",
+  "version": "1.0.3",
+  "description": "Read Claude Code replies aloud in turn.",
+  "author": {
+    "name": "LICHAOWU"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,15 @@
+{
+  "language": "zh",
+  "history": 50,
+  "hourly": 30,
+  "timeout": 60,
+  "max_chars": 5000,
+  "catch_up": false,
+  "quiet_hours": [],
+  "folders": {},
+  "command": [],
+  "voices": [],
+  "replace": {},
+  "disabled": [],
+  "keywords": []
+}
