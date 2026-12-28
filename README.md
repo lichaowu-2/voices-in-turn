@@ -1,10 +1,12 @@
 # voices-in-turn 1.0.3
 
-We use this approach ourselves and put it on GitHub for anyone who finds it useful. Maintenance is occasional. We don't accept pull requests.
+**Several Claude Code sessions reading replies aloud at once just talk over each other. voices-in-turn puts them in one queue, so you hear them one after another, each session in its own voice.**
 
-[中文说明](README.zh-CN.md) · [Adapting](docs/ADAPTING.md) · [Manual checks](docs/MANUAL.md)
+Needs Claude Code and Python 3.9+ (standard library only, nothing to install), plus the system's speech tools (built in on Windows and macOS, espeak-ng on Linux) · [中文说明](README.zh-CN.md) · [Adapting](docs/ADAPTING.md) · [Manual checks](docs/MANUAL.md)
 
-Claude Code sessions share a first-in, first-out speech queue. Each session keeps a voice, assigned in rotation among the installed voices for the prompt language. Voices for other languages are used only when there are none. Sessions sharing a voice within 12 hours announce their folder first. The reader doesn't use the microphone, change replies or initiate network requests. This release and all three system adapters are new implementations. We haven't used this version long term.
+Claude Code sessions share a first-in, first-out speech queue. Each session keeps a voice, assigned in rotation among the installed voices for the prompt language. Voices for other languages are used only when there are none. Sessions sharing a voice within 12 hours announce their folder first. The reader doesn't use the microphone, change replies or initiate network requests.
+
+We use this approach ourselves and put it on GitHub for anyone who finds it useful. Maintenance is occasional. We don't accept pull requests. This release and all three system adapters are new implementations. We haven't used this version long term.
 
 ## Install
 
